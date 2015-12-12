@@ -9,7 +9,6 @@ I am Kuo-Chih Mike Lo. I am the only one man in the team. I have deal with Ardui
 * Nov. 25 The front-end was implemented with bootstrap
 * Nov. 27 Change the color or navigation bar
 * Nov. 30 Add signin and signout page. (Can't get things done very much due to the flu.)
-
 * Dec. 1 ~ 8 The flu gets really bad, I suffered from severe muscle pain and headache
 * Dec. 9 trying to apply REACT to front end
 * Dec. 10 working on back-end and MongoDB
