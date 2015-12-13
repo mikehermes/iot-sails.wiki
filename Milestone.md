@@ -12,3 +12,5 @@ I am Kuo-Chih Mike Lo. I am the only one man in the team. I have deal with Ardui
 * Dec. 1 ~ 8 The flu gets really bad, I suffered from severe muscle pain and headache
 * Dec. 9 trying to apply REACT to front end
 * Dec. 10 working on back-end and MongoDB
+* Dec. 11 kind of connect to Heroku
+* Dec. 12 I have done my best.
